@@ -32,7 +32,7 @@ function JoinSessionContent() {
         }
 
         const response = await fetch(
-          "http://localhost:5000/api/sessions/join",
+               "https://mentorhub-x4dj.onrender.com/api/sessions/join",
           {
             method: "POST",
             headers: {

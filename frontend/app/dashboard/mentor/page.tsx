@@ -4,7 +4,7 @@ import { useEffect, useState, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabase";
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://mentorhub-x4dj.onrender.com";
 
 export default function MentorDashboard() {
   const router = useRouter();

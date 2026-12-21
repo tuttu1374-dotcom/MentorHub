@@ -313,7 +313,7 @@ function LiveSessionContent() {
           setUserRole(profile.role.toLowerCase());
           
         const response = await fetch(
-          "http://localhost:5000/api/sessions/join",
+          "https://mentorhub-x4dj.onrender.com/api/sessions/join",
           {
             method: "POST",
             headers: {
@@ -402,7 +402,7 @@ function LiveSessionContent() {
 
         if (cancelled) return;
 
-        socket = io("http://localhost:5000", {
+        socket = io("https://mentorhub-x4dj.onrender.com", {
           transports: ["websocket", "polling"],
         });
 
@@ -852,7 +852,7 @@ function LiveSessionContent() {
       }
 
       const response = await fetch(
-        `http://localhost:5000/api/sessions/${session.session_id}/end`,
+        "https://mentorhub-x4dj.onrender.com/api/sessions/${session.session_id}/end",
         {
           method: "POST",
           headers: {
